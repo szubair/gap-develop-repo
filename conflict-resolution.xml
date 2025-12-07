@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<conflict-resolution>
+ <conflict id="1" guid="87a033e1af52125def4406ee19477b4b">
+  <resolution>
+   <action>rename</action>
+   <configuration>
+    <ip type="exclusive" value="11.0.4.115"/>
+   </configuration>
+   <reason>Resolved IP conflict by assigning new available IP address 11.0.4.115</reason>
+  </resolution>
+ </conflict>
+</conflict-resolution>
